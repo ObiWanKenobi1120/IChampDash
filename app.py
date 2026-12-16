@@ -3704,8 +3704,8 @@ animateSnow();
         const minutes = now.getMinutes();
 
         // 12:30 PM (12:30) to 1:00 PM (13:00)
-        //const isLunchTime = (hours === 12 && minutes >= 30) || (hours === 13 && minutes < 0);
-        const isLunchTime = true; // TEMP: force play for testing
+        const isLunchTime = (hours === 12 && minutes >= 30) || (hours === 13 && minutes < 0);
+        //const isLunchTime = true; // TEMP: force play for testing
 
         if (isLunchTime && !isPlaying) {
             audio.volume = 0.6;
