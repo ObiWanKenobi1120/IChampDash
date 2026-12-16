@@ -3732,6 +3732,16 @@ animateSnow();
     }, { once: true });
 })();
 
+    /* ============================================================
+       AUTO-REFRESH — picks up new GitHub deploys without interrupting music
+       ============================================================ */
+    setInterval(() => {
+        const now = new Date();
+        const h = now.getHours(), m = now.getMinutes();
+        const inMusicWindow = (h === 12 && m >= 30) || (h === 13 && m < 0);
+        if (!inMusicWindow) location.reload();
+    }, 30 * 60 * 1000)
+
 </script>
 </body>
 </html>
