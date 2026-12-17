@@ -3702,9 +3702,9 @@ animateSnow();
         const now = new Date();
         const hours = now.getHours();
         const minutes = now.getMinutes();
-
-        // 12:30 PM (12:30) to 1:00 PM (13:00)
-        const isLunchTime = (hours === 12 && minutes >= 30) || (hours === 13 && minutes < 0);
+        
+        // 12:00 PM (12:00) to 1:20 PM (13:20)
+        const isLunchTime = (hours === 12) || (hours === 13 && minutes <= 20);
         //const isLunchTime = true; // TEMP: force play for testing
 
         if (isLunchTime && !isPlaying) {
